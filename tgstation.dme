@@ -3530,6 +3530,8 @@
 #include "code\modules\admin\trophy_manager.dm"
 #include "code\modules\admin\whitelist.dm"
 #include "code\modules\admin\callproc\callproc.dm"
+#include "code\modules\admin\od_memory\od_memory_tools.dm"
+#include "code\modules\admin\od_memory\od_memory_tools_tg.dm"
 #include "code\modules\admin\smites\_smite.dm"
 #include "code\modules\admin\smites\bad_luck.dm"
 #include "code\modules\admin\smites\become_object.dm"
